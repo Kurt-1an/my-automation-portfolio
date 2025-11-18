@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-automation-portfolio/static/css/main.cb5e589d.css",
+    "main.js": "/my-automation-portfolio/static/js/main.ba3b0267.js",
+    "static/js/453.7ac53cc1.chunk.js": "/my-automation-portfolio/static/js/453.7ac53cc1.chunk.js",
+    "index.html": "/my-automation-portfolio/index.html",
+    "main.cb5e589d.css.map": "/my-automation-portfolio/static/css/main.cb5e589d.css.map",
+    "main.ba3b0267.js.map": "/my-automation-portfolio/static/js/main.ba3b0267.js.map",
+    "453.7ac53cc1.chunk.js.map": "/my-automation-portfolio/static/js/453.7ac53cc1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb5e589d.css",
+    "static/js/main.ba3b0267.js"
+  ]
+}
